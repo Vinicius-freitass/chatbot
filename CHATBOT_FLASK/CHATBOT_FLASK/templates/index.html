@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>ChatBot Operadora</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+        Bem-vindo {{ nome }}
+    </div>
+
+    <div class="chat-box" id="chat-box">
+        <div class="bot-msg">
+            Olá {{ nome }}! Como posso ajudar?
+        </div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="mensagem" placeholder="Digite sua pergunta">
+        <button onclick="enviarMensagem()">Enviar</button>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
+
+
